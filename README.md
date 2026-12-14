@@ -7,12 +7,15 @@
 - `AGENTS.md`는 영상+대본이 주어졌을 때 PC 조작으로 Typecast TTS를 생성하고 CapCut 편집 프로젝트를 저장하도록 Codex에 지시합니다.
 - `.agents/skills/shorts-factory/SKILL.md`는 반복 제작 절차입니다. Codex에서 이 저장소를 열면 프로젝트 스킬로 사용할 수 있습니다.
 - Typecast 목소리는 **필재, 1.2배속, 쉼 0**으로 저장했습니다. 영어 원음의 발화 타임코드에 맞춰 한국어 자막을 만들고 원음은 유지하도록 했습니다.
+- 글꼴, Shorts 안전 여백, 제목·자막 배치, 강조 효과, 무료 효과음 기본값은 `config/shorts-visual-style.md`에 저장했습니다.
+- 실제 자막·제목·음악·효과음까지 CapCut 타임라인에서 편집하고, 편집 가능한 CapCut 프로젝트를 저장합니다.
 - 처음 한 번 Typecast에 로그인하면 다음부터 영상 파일과 대본을 주고 제작을 요청할 수 있습니다.
 
 ## 폴더
 - `AGENTS.md`: 매번 적용할 Codex 프로젝트 지침
 - `.agents/skills/shorts-factory/SKILL.md`: Typecast → CapCut 자동 제작 스킬
 - `config/typecast-voice.md`: 반복 사용할 TTS 목소리와 말투
+- `config/shorts-visual-style.md`: 글꼴·제목/자막 위치·강조·효과음 스타일
 - `topics/`: 출처와 함께 정리한 주제별 팩트시트
 - `scripts/`: 내레이션·장면·제목·설명
 - `captions/`: SRT 자막
