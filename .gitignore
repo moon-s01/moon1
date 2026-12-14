@@ -1,0 +1,3 @@
+# Local episode assets and editor projects stay in the Codex project folder, not public GitHub.
+outputs/**
+!outputs/README.md
